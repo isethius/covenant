@@ -1,4 +1,4 @@
-# CODEX
+# Covenant
 
 Be your own inscriptions marketplace
 
@@ -12,7 +12,7 @@ Be your own inscriptions marketplace
 ```bash
 npm install
 printf "SELLING_WALLET_PRIVATE_KEY=...\n" > .dev.vars
-npx wrangler@latest d1 migrations apply codex --local
+npx wrangler@latest d1 migrations apply covenant --local
 npm run dev
 ```
 
@@ -29,8 +29,8 @@ Trigger a scheduled run in the browser (scheduled crons must be enabled via `npm
 ## Production
 
 ```bash
-npx wrangler@latest d1 create codex
-npx wrangler@latest d1 migrations apply codex --remote
+npx wrangler@latest d1 create covenant
+npx wrangler@latest d1 migrations apply covenant --remote
 npx wrangler@latest secret put SELLING_WALLET_PRIVATE_KEY
 npm run deploy
 ```

@@ -6,7 +6,7 @@ export default class Xverse {
   async authorize() {
     const response = await request("wallet_connect", {
       addresses: ['ordinals', 'payment'],
-      message: "CODEX"
+      message: "Covenant"
     })
 
     if (response.status === "success") {
